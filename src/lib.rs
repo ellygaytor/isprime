@@ -4,12 +4,12 @@ pub fn check_prime(num: u64) -> bool {
     if num < 2 {
         return false;
     }
-    if num.is_multiple_of(2) {
+    if num % 2 == 0 {
         return num == 2;
     }
     let mut i = 3;
     while i <= num / i {
-        if num.is_multiple_of(i) {
+        if num % i == 0 {
             return false;
         }
         i += 2;
